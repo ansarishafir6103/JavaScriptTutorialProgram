@@ -1,4 +1,7 @@
-console.log("hiii");
+"use strict" //treat all js code as newer version 
 
-console.log("hiii");
+console.log(typeof null);
+console.log(typeof undefined);
+
+
 
